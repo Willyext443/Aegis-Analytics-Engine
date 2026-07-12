@@ -1,0 +1,161 @@
+event_id,Timestamp,Hostname,User,EventID,Image,CommandLine,EventType,DestinationIp,DestinationPort,Severity,Label
+CSE--00001,2026-07-01 09:00:02,WIN-23,svc_web,3,chrome.exe,,NetworkConnect,10.6.16.8,443,Low,BENIGN
+CSE--00002,2026-07-01 09:00:10,WIN-02,svc_web,4624,nmap.exe,nmap -sS -p- target,ProcessCreate,10.5.52.24,53047,High,PortScan
+CSE--00003,2026-07-01 09:00:12,WIN-21,admin,3,vssadmin.exe,delete shadows /all /quiet,ProcessCreate,10.3.148.253,3389,Critical,Ransomware
+CSE--00004,2026-07-01 09:00:18,WIN-25,alice,3,chrome.exe,,NetworkConnect,10.6.138.254,443,Low,BENIGN
+CSE--00005,2026-07-01 09:00:19,WIN-19,svc_web,11,unknown.exe,high-rate connection burst,NetworkConnect,10.7.73.68,80,Critical,DoS
+CSE--00006,2026-07-01 09:00:23,WIN-01,alice,4625,vssadmin.exe,delete shadows /all /quiet,ProcessCreate,10.1.197.98,445,Critical,Ransomware
+CSE--00007,2026-07-01 09:00:28,WIN-18,alice,4624,powershell.exe,repeated authentication attempts,FailedLogon,10.1.152.216,22,High,BruteForce
+CSE--00008,2026-07-01 09:00:34,WIN-18,bob,11,chrome.exe,,NetworkConnect,10.7.35.251,443,Low,BENIGN
+CSE--00009,2026-07-01 09:00:41,WIN-19,bob,1,vssadmin.exe,delete shadows /all /quiet,ProcessCreate,10.8.231.31,139,Critical,Ransomware
+CSE--00010,2026-07-01 09:00:43,WIN-14,bob,1,powershell.exe,repeated authentication attempts,FailedLogon,10.7.109.139,22,High,BruteForce
+CSE--00011,2026-07-01 09:00:45,WIN-15,bob,1,nmap.exe,nmap -sS -p- target,ProcessCreate,10.5.55.64,23220,High,PortScan
+CSE--00012,2026-07-01 09:00:53,WIN-09,svc_web,11,unknown.exe,high-rate connection burst,NetworkConnect,10.7.246.55,80,Critical,DoS
+CSE--00013,2026-07-01 09:01:00,WIN-17,alice,3,powershell.exe,repeated authentication attempts,FailedLogon,10.5.29.13,445,High,BruteForce
+CSE--00014,2026-07-01 09:01:02,WIN-05,admin,13,nmap.exe,nmap -sS -p- target,ProcessCreate,10.9.161.240,44251,High,PortScan
+CSE--00015,2026-07-01 09:01:08,WIN-10,alice,4625,w3wp.exe,suspicious web request,WebRequest,10.5.35.226,80,High,WebAttack
+CSE--00016,2026-07-01 09:01:13,WIN-09,alice,1,w3wp.exe,suspicious web request,WebRequest,10.9.107.184,80,High,WebAttack
+CSE--00017,2026-07-01 09:01:20,WIN-19,bob,13,unknown.exe,high-rate connection burst,NetworkConnect,10.0.57.20,443,Critical,DoS
+CSE--00018,2026-07-01 09:01:23,WIN-06,svc_web,1,chrome.exe,,NetworkConnect,10.8.208.250,443,Low,BENIGN
+CSE--00019,2026-07-01 09:01:26,WIN-08,bob,1,powershell.exe,repeated authentication attempts,FailedLogon,10.7.113.52,3389,High,BruteForce
+CSE--00020,2026-07-01 09:01:30,WIN-04,svc_web,11,chrome.exe,,NetworkConnect,10.0.59.225,443,Low,BENIGN
+CSE--00021,2026-07-01 09:01:36,WIN-04,admin,4624,chrome.exe,,NetworkConnect,10.8.100.94,443,Low,BENIGN
+CSE--00022,2026-07-01 09:01:41,WIN-19,admin,13,nmap.exe,nmap -sS -p- target,ProcessCreate,10.9.154.104,21377,High,PortScan
+CSE--00023,2026-07-01 09:01:49,WIN-07,bob,1,chrome.exe,,NetworkConnect,10.9.171.24,443,Low,BENIGN
+CSE--00024,2026-07-01 09:01:50,WIN-25,alice,13,chrome.exe,,NetworkConnect,10.6.253.103,443,Low,BENIGN
+CSE--00025,2026-07-01 09:01:54,WIN-14,svc_web,3,chrome.exe,,NetworkConnect,10.7.162.244,443,Low,BENIGN
+CSE--00026,2026-07-01 09:02:02,WIN-13,bob,4625,chrome.exe,,NetworkConnect,10.1.146.61,443,Low,BENIGN
+CSE--00027,2026-07-01 09:02:06,WIN-10,svc_web,13,chrome.exe,,NetworkConnect,10.9.10.220,443,Low,BENIGN
+CSE--00028,2026-07-01 09:02:10,WIN-03,svc_web,3,chrome.exe,,NetworkConnect,10.7.65.252,443,Low,BENIGN
+CSE--00029,2026-07-01 09:02:18,WIN-12,bob,4625,chrome.exe,,NetworkConnect,10.6.129.214,443,Low,BENIGN
+CSE--00030,2026-07-01 09:02:20,WIN-20,alice,3,unknown.exe,high-rate connection burst,NetworkConnect,10.7.58.145,80,Critical,DoS
+CSE--00031,2026-07-01 09:02:25,WIN-12,alice,4624,chrome.exe,,NetworkConnect,10.4.61.204,443,Low,BENIGN
+CSE--00032,2026-07-01 09:02:31,WIN-24,admin,11,chrome.exe,,NetworkConnect,10.2.138.158,443,Low,BENIGN
+CSE--00033,2026-07-01 09:02:35,WIN-20,admin,4624,unknown.exe,high-rate connection burst,NetworkConnect,10.7.166.47,443,Critical,DoS
+CSE--00034,2026-07-01 09:02:36,WIN-10,admin,13,chrome.exe,,NetworkConnect,10.7.251.115,443,Low,BENIGN
+CSE--00035,2026-07-01 09:02:42,WIN-24,svc_web,11,chrome.exe,,NetworkConnect,10.1.98.81,443,Low,BENIGN
+CSE--00036,2026-07-01 09:02:47,WIN-01,admin,13,vssadmin.exe,delete shadows /all /quiet,ProcessCreate,10.0.27.142,445,Critical,Ransomware
+CSE--00037,2026-07-01 09:02:55,WIN-18,svc_web,4624,chrome.exe,,NetworkConnect,10.9.27.39,443,Low,BENIGN
+CSE--00038,2026-07-01 09:02:59,WIN-01,svc_web,13,unknown.exe,high-rate connection burst,NetworkConnect,10.3.108.68,443,Critical,DoS
+CSE--00039,2026-07-01 09:03:07,WIN-05,alice,1,chrome.exe,,NetworkConnect,10.9.101.109,443,Low,BENIGN
+CSE--00040,2026-07-01 09:03:10,WIN-01,alice,3,unknown.exe,high-rate connection burst,NetworkConnect,10.4.252.113,443,Critical,DoS
+CSE--00041,2026-07-01 09:03:11,WIN-22,alice,3,vssadmin.exe,delete shadows /all /quiet,ProcessCreate,10.9.223.163,3389,Critical,Ransomware
+CSE--00042,2026-07-01 09:03:17,WIN-18,svc_web,13,chrome.exe,,NetworkConnect,10.5.59.249,443,Low,BENIGN
+CSE--00043,2026-07-01 09:03:18,WIN-08,bob,11,chrome.exe,,NetworkConnect,10.2.147.113,443,Low,BENIGN
+CSE--00044,2026-07-01 09:03:19,WIN-07,bob,1,chrome.exe,,NetworkConnect,10.4.139.107,443,Low,BENIGN
+CSE--00045,2026-07-01 09:03:24,WIN-11,bob,4625,unknown.exe,high-rate connection burst,NetworkConnect,10.2.228.138,443,Critical,DoS
+CSE--00046,2026-07-01 09:03:28,WIN-15,alice,4624,chrome.exe,,NetworkConnect,10.2.253.247,443,Low,BENIGN
+CSE--00047,2026-07-01 09:03:36,WIN-25,svc_web,4624,chrome.exe,,NetworkConnect,10.1.168.219,443,Low,BENIGN
+CSE--00048,2026-07-01 09:03:37,WIN-08,svc_web,4624,nmap.exe,nmap -sS -p- target,ProcessCreate,10.4.14.12,15386,High,PortScan
+CSE--00049,2026-07-01 09:03:40,WIN-06,alice,13,chrome.exe,,NetworkConnect,10.7.130.118,443,Low,BENIGN
+CSE--00050,2026-07-01 09:03:46,WIN-01,svc_web,11,vssadmin.exe,delete shadows /all /quiet,ProcessCreate,10.7.54.61,139,Critical,Ransomware
+CSE--00051,2026-07-01 09:03:47,WIN-04,alice,11,chrome.exe,,NetworkConnect,10.3.128.174,443,Low,BENIGN
+CSE--00052,2026-07-01 09:03:55,WIN-16,admin,4625,chrome.exe,,NetworkConnect,10.2.187.136,443,Low,BENIGN
+CSE--00053,2026-07-01 09:04:01,WIN-12,alice,4625,unknown.exe,high-rate connection burst,NetworkConnect,10.4.63.117,80,Critical,DoS
+CSE--00054,2026-07-01 09:04:05,WIN-08,bob,13,chrome.exe,,NetworkConnect,10.4.209.30,443,Low,BENIGN
+CSE--00055,2026-07-01 09:04:13,WIN-12,alice,4625,chrome.exe,,NetworkConnect,10.6.143.9,443,Low,BENIGN
+CSE--00056,2026-07-01 09:04:19,WIN-11,bob,3,chrome.exe,,NetworkConnect,10.7.46.170,443,Low,BENIGN
+CSE--00057,2026-07-01 09:04:23,WIN-22,alice,3,chrome.exe,,NetworkConnect,10.9.1.71,443,Low,BENIGN
+CSE--00058,2026-07-01 09:04:24,WIN-15,bob,4624,chrome.exe,,NetworkConnect,10.6.58.191,443,Low,BENIGN
+CSE--00059,2026-07-01 09:04:25,WIN-05,admin,4624,powershell.exe,repeated authentication attempts,FailedLogon,10.1.251.183,445,High,BruteForce
+CSE--00060,2026-07-01 09:04:31,WIN-14,admin,4625,chrome.exe,,NetworkConnect,10.7.116.106,443,Low,BENIGN
+CSE--00061,2026-07-01 09:04:36,WIN-12,svc_web,4625,chrome.exe,,NetworkConnect,10.5.66.143,443,Low,BENIGN
+CSE--00062,2026-07-01 09:04:37,WIN-14,alice,4624,vssadmin.exe,delete shadows /all /quiet,ProcessCreate,10.1.179.217,445,Critical,Ransomware
+CSE--00063,2026-07-01 09:04:42,WIN-14,svc_web,11,chrome.exe,,NetworkConnect,10.6.35.37,443,Low,BENIGN
+CSE--00064,2026-07-01 09:04:45,WIN-25,alice,11,chrome.exe,,NetworkConnect,10.1.139.114,443,Low,BENIGN
+CSE--00065,2026-07-01 09:04:52,WIN-11,alice,1,chrome.exe,,NetworkConnect,10.9.28.2,443,Low,BENIGN
+CSE--00066,2026-07-01 09:05:00,WIN-13,svc_web,11,powershell.exe,repeated authentication attempts,FailedLogon,10.0.223.5,22,High,BruteForce
+CSE--00067,2026-07-01 09:05:02,WIN-11,bob,11,chrome.exe,,NetworkConnect,10.1.124.112,443,Low,BENIGN
+CSE--00068,2026-07-01 09:05:05,WIN-25,svc_web,13,chrome.exe,,NetworkConnect,10.2.131.51,443,Low,BENIGN
+CSE--00069,2026-07-01 09:05:13,WIN-02,admin,11,powershell.exe,repeated authentication attempts,FailedLogon,10.4.140.152,445,High,BruteForce
+CSE--00070,2026-07-01 09:05:15,WIN-23,alice,4624,nmap.exe,nmap -sS -p- target,ProcessCreate,10.7.77.246,64053,High,PortScan
+CSE--00071,2026-07-01 09:05:18,WIN-04,svc_web,11,chrome.exe,,NetworkConnect,10.6.173.174,443,Low,BENIGN
+CSE--00072,2026-07-01 09:05:23,WIN-11,bob,4625,powershell.exe,repeated authentication attempts,FailedLogon,10.6.66.153,445,High,BruteForce
+CSE--00073,2026-07-01 09:05:25,WIN-25,alice,4625,nmap.exe,nmap -sS -p- target,ProcessCreate,10.7.98.58,27749,High,PortScan
+CSE--00074,2026-07-01 09:05:31,WIN-15,bob,4624,update_service.exe,periodic outbound beacon,NetworkConnect,10.6.186.174,4444,High,Bot
+CSE--00075,2026-07-01 09:05:35,WIN-21,svc_web,11,chrome.exe,,NetworkConnect,10.8.214.248,443,Low,BENIGN
+CSE--00076,2026-07-01 09:05:37,WIN-08,svc_web,1,powershell.exe,repeated authentication attempts,FailedLogon,10.3.230.227,22,High,BruteForce
+CSE--00077,2026-07-01 09:05:43,WIN-05,svc_web,1,chrome.exe,,NetworkConnect,10.2.240.115,443,Low,BENIGN
+CSE--00078,2026-07-01 09:05:48,WIN-20,admin,3,chrome.exe,,NetworkConnect,10.8.8.162,443,Low,BENIGN
+CSE--00079,2026-07-01 09:05:55,WIN-22,alice,4624,chrome.exe,,NetworkConnect,10.6.191.65,443,Low,BENIGN
+CSE--00080,2026-07-01 09:06:01,WIN-07,alice,11,chrome.exe,,NetworkConnect,10.2.69.17,443,Low,BENIGN
+CSE--00081,2026-07-01 09:06:06,WIN-13,admin,3,chrome.exe,,NetworkConnect,10.0.169.70,443,Low,BENIGN
+CSE--00082,2026-07-01 09:06:14,WIN-23,svc_web,11,powershell.exe,repeated authentication attempts,FailedLogon,10.1.40.84,445,High,BruteForce
+CSE--00083,2026-07-01 09:06:22,WIN-08,admin,11,chrome.exe,,NetworkConnect,10.2.15.37,443,Low,BENIGN
+CSE--00084,2026-07-01 09:06:29,WIN-06,svc_web,4624,w3wp.exe,suspicious web request,WebRequest,10.2.187.102,443,High,WebAttack
+CSE--00085,2026-07-01 09:06:36,WIN-22,admin,4625,update_service.exe,periodic outbound beacon,NetworkConnect,10.1.69.219,9001,High,Bot
+CSE--00086,2026-07-01 09:06:42,WIN-18,admin,13,powershell.exe,repeated authentication attempts,FailedLogon,10.3.62.253,445,High,BruteForce
+CSE--00087,2026-07-01 09:06:45,WIN-18,bob,3,nmap.exe,nmap -sS -p- target,ProcessCreate,10.5.37.116,5651,High,PortScan
+CSE--00088,2026-07-01 09:06:52,WIN-21,admin,3,chrome.exe,,NetworkConnect,10.3.177.243,443,Low,BENIGN
+CSE--00089,2026-07-01 09:06:57,WIN-14,alice,13,nmap.exe,nmap -sS -p- target,ProcessCreate,10.0.41.12,6123,High,PortScan
+CSE--00090,2026-07-01 09:07:02,WIN-11,admin,13,nmap.exe,nmap -sS -p- target,ProcessCreate,10.7.212.124,19799,High,PortScan
+CSE--00091,2026-07-01 09:07:05,WIN-06,admin,4624,powershell.exe,repeated authentication attempts,FailedLogon,10.2.49.13,445,High,BruteForce
+CSE--00092,2026-07-01 09:07:11,WIN-20,svc_web,11,chrome.exe,,NetworkConnect,10.6.234.248,443,Low,BENIGN
+CSE--00093,2026-07-01 09:07:12,WIN-09,alice,3,unknown.exe,high-rate connection burst,NetworkConnect,10.9.99.93,443,Critical,DoS
+CSE--00094,2026-07-01 09:07:14,WIN-17,bob,11,chrome.exe,,NetworkConnect,10.0.23.10,443,Low,BENIGN
+CSE--00095,2026-07-01 09:07:20,WIN-19,admin,4625,chrome.exe,,NetworkConnect,10.9.153.122,443,Low,BENIGN
+CSE--00096,2026-07-01 09:07:21,WIN-05,svc_web,4625,nmap.exe,nmap -sS -p- target,ProcessCreate,10.3.16.147,17402,High,PortScan
+CSE--00097,2026-07-01 09:07:25,WIN-12,admin,4624,chrome.exe,,NetworkConnect,10.5.244.135,443,Low,BENIGN
+CSE--00098,2026-07-01 09:07:33,WIN-22,svc_web,13,chrome.exe,,NetworkConnect,10.7.178.144,443,Low,BENIGN
+CSE--00099,2026-07-01 09:07:39,WIN-05,alice,4624,w3wp.exe,suspicious web request,WebRequest,10.4.245.55,443,High,WebAttack
+CSE--00100,2026-07-01 09:07:43,WIN-21,svc_web,13,chrome.exe,,NetworkConnect,10.7.51.175,443,Low,BENIGN
+CSE--00101,2026-07-01 09:07:47,WIN-24,admin,1,powershell.exe,repeated authentication attempts,FailedLogon,10.2.213.226,3389,High,BruteForce
+CSE--00102,2026-07-01 09:07:48,WIN-09,bob,1,chrome.exe,,NetworkConnect,10.2.239.70,443,Low,BENIGN
+CSE--00103,2026-07-01 09:07:54,WIN-15,admin,11,unknown.exe,high-rate connection burst,NetworkConnect,10.1.94.252,80,Critical,DoS
+CSE--00104,2026-07-01 09:07:59,WIN-10,admin,4624,nmap.exe,nmap -sS -p- target,ProcessCreate,10.4.81.104,37545,High,PortScan
+CSE--00105,2026-07-01 09:08:03,WIN-15,admin,1,chrome.exe,,NetworkConnect,10.8.111.196,443,Low,BENIGN
+CSE--00106,2026-07-01 09:08:05,WIN-15,alice,4624,chrome.exe,,NetworkConnect,10.3.250.24,443,Low,BENIGN
+CSE--00107,2026-07-01 09:08:13,WIN-10,svc_web,3,nmap.exe,nmap -sS -p- target,ProcessCreate,10.6.176.180,20197,High,PortScan
+CSE--00108,2026-07-01 09:08:16,WIN-05,bob,1,powershell.exe,repeated authentication attempts,FailedLogon,10.8.68.168,445,High,BruteForce
+CSE--00109,2026-07-01 09:08:17,WIN-25,alice,3,vssadmin.exe,delete shadows /all /quiet,ProcessCreate,10.4.96.240,445,Critical,Ransomware
+CSE--00110,2026-07-01 09:08:21,WIN-24,admin,4624,chrome.exe,,NetworkConnect,10.3.111.194,443,Low,BENIGN
+CSE--00111,2026-07-01 09:08:27,WIN-23,svc_web,13,chrome.exe,,NetworkConnect,10.6.253.13,443,Low,BENIGN
+CSE--00112,2026-07-01 09:08:30,WIN-11,alice,13,chrome.exe,,NetworkConnect,10.0.211.248,443,Low,BENIGN
+CSE--00113,2026-07-01 09:08:36,WIN-11,admin,1,chrome.exe,,NetworkConnect,10.1.96.206,443,Low,BENIGN
+CSE--00114,2026-07-01 09:08:40,WIN-12,svc_web,13,w3wp.exe,suspicious web request,WebRequest,10.3.164.199,443,High,WebAttack
+CSE--00115,2026-07-01 09:08:42,WIN-07,admin,3,unknown.exe,high-rate connection burst,NetworkConnect,10.2.8.67,443,Critical,DoS
+CSE--00116,2026-07-01 09:08:49,WIN-21,alice,4624,chrome.exe,,NetworkConnect,10.5.86.36,443,Low,BENIGN
+CSE--00117,2026-07-01 09:08:50,WIN-20,svc_web,4625,unknown.exe,high-rate connection burst,NetworkConnect,10.2.4.56,80,Critical,DoS
+CSE--00118,2026-07-01 09:08:58,WIN-08,bob,4624,chrome.exe,,NetworkConnect,10.8.220.207,443,Low,BENIGN
+CSE--00119,2026-07-01 09:09:03,WIN-23,bob,1,unknown.exe,high-rate connection burst,NetworkConnect,10.1.16.24,80,Critical,DoS
+CSE--00120,2026-07-01 09:09:11,WIN-01,bob,4624,unknown.exe,high-rate connection burst,NetworkConnect,10.1.143.231,80,Critical,DoS
+CSE--00121,2026-07-01 09:09:14,WIN-11,svc_web,11,powershell.exe,repeated authentication attempts,FailedLogon,10.2.40.129,3389,High,BruteForce
+CSE--00122,2026-07-01 09:09:15,WIN-09,bob,13,nmap.exe,nmap -sS -p- target,ProcessCreate,10.9.194.22,51351,High,PortScan
+CSE--00123,2026-07-01 09:09:18,WIN-03,admin,4624,powershell.exe,repeated authentication attempts,FailedLogon,10.2.44.48,3389,High,BruteForce
+CSE--00124,2026-07-01 09:09:20,WIN-03,bob,13,nmap.exe,nmap -sS -p- target,ProcessCreate,10.8.86.176,51409,High,PortScan
+CSE--00125,2026-07-01 09:09:25,WIN-11,svc_web,11,chrome.exe,,NetworkConnect,10.1.69.78,443,Low,BENIGN
+CSE--00126,2026-07-01 09:09:32,WIN-08,admin,13,unknown.exe,high-rate connection burst,NetworkConnect,10.2.203.248,80,Critical,DoS
+CSE--00127,2026-07-01 09:09:37,WIN-14,svc_web,3,unknown.exe,high-rate connection burst,NetworkConnect,10.7.107.113,80,Critical,DoS
+CSE--00128,2026-07-01 09:09:42,WIN-21,alice,1,chrome.exe,,NetworkConnect,10.6.214.140,443,Low,BENIGN
+CSE--00129,2026-07-01 09:09:46,WIN-12,svc_web,13,nmap.exe,nmap -sS -p- target,ProcessCreate,10.4.113.131,23266,High,PortScan
+CSE--00130,2026-07-01 09:09:49,WIN-24,svc_web,11,chrome.exe,,NetworkConnect,10.4.175.117,443,Low,BENIGN
+CSE--00131,2026-07-01 09:09:51,WIN-13,bob,3,chrome.exe,,NetworkConnect,10.3.89.142,443,Low,BENIGN
+CSE--00132,2026-07-01 09:09:58,WIN-15,alice,11,chrome.exe,,NetworkConnect,10.4.32.148,443,Low,BENIGN
+CSE--00133,2026-07-01 09:10:06,WIN-22,bob,11,chrome.exe,,NetworkConnect,10.7.88.209,443,Low,BENIGN
+CSE--00134,2026-07-01 09:10:08,WIN-06,bob,13,chrome.exe,,NetworkConnect,10.2.196.109,443,Low,BENIGN
+CSE--00135,2026-07-01 09:10:13,WIN-03,alice,3,chrome.exe,,NetworkConnect,10.6.253.105,443,Low,BENIGN
+CSE--00136,2026-07-01 09:10:18,WIN-24,svc_web,4624,chrome.exe,,NetworkConnect,10.1.137.199,443,Low,BENIGN
+CSE--00137,2026-07-01 09:10:22,WIN-21,svc_web,3,vssadmin.exe,delete shadows /all /quiet,ProcessCreate,10.1.121.54,139,Critical,Ransomware
+CSE--00138,2026-07-01 09:10:25,WIN-25,svc_web,1,unknown.exe,high-rate connection burst,NetworkConnect,10.4.148.147,80,Critical,DoS
+CSE--00139,2026-07-01 09:10:30,WIN-03,svc_web,4624,update_service.exe,periodic outbound beacon,NetworkConnect,10.2.137.161,4444,High,Bot
+CSE--00140,2026-07-01 09:10:35,WIN-11,admin,11,powershell.exe,repeated authentication attempts,FailedLogon,10.5.32.204,3389,High,BruteForce
+CSE--00141,2026-07-01 09:10:38,WIN-10,bob,11,chrome.exe,,NetworkConnect,10.2.225.117,443,Low,BENIGN
+CSE--00142,2026-07-01 09:10:40,WIN-15,alice,1,nmap.exe,nmap -sS -p- target,ProcessCreate,10.1.48.1,16410,High,PortScan
+CSE--00143,2026-07-01 09:10:46,WIN-21,bob,1,unknown.exe,high-rate connection burst,NetworkConnect,10.5.188.226,80,Critical,DoS
+CSE--00144,2026-07-01 09:10:47,WIN-12,svc_web,11,nmap.exe,nmap -sS -p- target,ProcessCreate,10.7.111.23,10756,High,PortScan
+CSE--00145,2026-07-01 09:10:50,WIN-08,svc_web,13,chrome.exe,,NetworkConnect,10.8.96.192,443,Low,BENIGN
+CSE--00146,2026-07-01 09:10:52,WIN-03,alice,4624,chrome.exe,,NetworkConnect,10.9.215.94,443,Low,BENIGN
+CSE--00147,2026-07-01 09:10:54,WIN-17,bob,3,chrome.exe,,NetworkConnect,10.6.42.164,443,Low,BENIGN
+CSE--00148,2026-07-01 09:11:00,WIN-24,bob,1,chrome.exe,,NetworkConnect,10.1.222.30,443,Low,BENIGN
+CSE--00149,2026-07-01 09:11:01,WIN-03,admin,4625,powershell.exe,repeated authentication attempts,FailedLogon,10.2.137.188,22,High,BruteForce
+CSE--00150,2026-07-01 09:11:03,WIN-02,svc_web,11,chrome.exe,,NetworkConnect,10.1.59.59,443,Low,BENIGN
+CSE--00151,2026-07-01 09:11:10,WIN-02,svc_web,1,w3wp.exe,suspicious web request,WebRequest,10.1.190.31,443,High,WebAttack
+CSE--00152,2026-07-01 09:11:18,WIN-18,bob,3,update_service.exe,periodic outbound beacon,NetworkConnect,10.4.124.119,4444,High,Bot
+CSE--00153,2026-07-01 09:11:19,WIN-08,svc_web,4625,w3wp.exe,suspicious web request,WebRequest,10.3.121.108,80,High,WebAttack
+CSE--00154,2026-07-01 09:11:25,WIN-13,admin,11,chrome.exe,,NetworkConnect,10.9.31.112,443,Low,BENIGN
+CSE--00155,2026-07-01 09:11:33,WIN-09,alice,1,chrome.exe,,NetworkConnect,10.7.160.105,443,Low,BENIGN
+CSE--00156,2026-07-01 09:11:36,WIN-18,bob,1,unknown.exe,high-rate connection burst,NetworkConnect,10.8.25.174,80,Critical,DoS
+CSE--00157,2026-07-01 09:11:44,WIN-03,alice,1,chrome.exe,,NetworkConnect,10.6.190.176,443,Low,BENIGN
+CSE--00158,2026-07-01 09:11:48,WIN-12,bob,3,update_service.exe,periodic outbound beacon,NetworkConnect,10.9.221.211,8080,High,Bot
+CSE--00159,2026-07-01 09:11:53,WIN-17,bob,4625,chrome.exe,,NetworkConnect,10.8.245.16,443,Low,BENIGN
+CSE--00160,2026-07-01 09:11:54,WIN-16,admin,4624,vssadmin.exe,delete shadows /all /quiet,ProcessCreate,10.2.13.82,139,Critical,Ransomware

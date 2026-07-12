@@ -1,0 +1,161 @@
+event_id,timestamp,hostname,facility,severity,program,pid,user,message,event_type,attack_cat,label
+UNSW-00001,2026-07-01 09:00:01,LINUX-03,daemon,Low,chrome.exe,24738,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00002,2026-07-01 09:00:03,LINUX-09,user,High,powershell.exe,11760,analyst,repeated authentication attempts,FailedLogon,BruteForce,1
+UNSW-00003,2026-07-01 09:00:05,LINUX-15,auth,Low,chrome.exe,58853,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00004,2026-07-01 09:00:08,LINUX-04,user,High,nmap.exe,21952,www-data,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00005,2026-07-01 09:00:15,LINUX-16,auth,Low,chrome.exe,58113,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00006,2026-07-01 09:00:19,LINUX-07,local0,Low,chrome.exe,61709,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00007,2026-07-01 09:00:23,LINUX-19,auth,High,w3wp.exe,53695,root,suspicious web request,WebRequest,WebAttack,1
+UNSW-00008,2026-07-01 09:00:25,LINUX-05,local0,Low,chrome.exe,11113,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00009,2026-07-01 09:00:28,LINUX-16,daemon,Low,chrome.exe,13610,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00010,2026-07-01 09:00:33,LINUX-18,daemon,Low,chrome.exe,30522,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00011,2026-07-01 09:00:38,LINUX-18,daemon,Low,chrome.exe,10457,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00012,2026-07-01 09:00:46,LINUX-19,local0,Low,chrome.exe,3661,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00013,2026-07-01 09:00:49,LINUX-15,local0,Low,chrome.exe,27508,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00014,2026-07-01 09:00:55,LINUX-08,user,Low,chrome.exe,28558,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00015,2026-07-01 09:00:58,LINUX-14,daemon,High,update_service.exe,8797,www-data,periodic outbound beacon,NetworkConnect,Bot,1
+UNSW-00016,2026-07-01 09:01:03,LINUX-03,local0,Low,chrome.exe,58652,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00017,2026-07-01 09:01:04,LINUX-03,daemon,Low,chrome.exe,9170,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00018,2026-07-01 09:01:08,LINUX-18,user,Low,chrome.exe,29720,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00019,2026-07-01 09:01:10,LINUX-10,local0,Low,chrome.exe,63642,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00020,2026-07-01 09:01:18,LINUX-15,user,Low,chrome.exe,37275,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00021,2026-07-01 09:01:23,LINUX-04,auth,Low,chrome.exe,20850,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00022,2026-07-01 09:01:31,LINUX-05,auth,Low,chrome.exe,63679,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00023,2026-07-01 09:01:36,LINUX-03,user,Low,chrome.exe,3706,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00024,2026-07-01 09:01:40,LINUX-12,local0,Critical,unknown.exe,24533,root,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00025,2026-07-01 09:01:45,LINUX-10,local0,Low,chrome.exe,64874,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00026,2026-07-01 09:01:47,LINUX-16,local0,High,w3wp.exe,14814,root,suspicious web request,WebRequest,WebAttack,1
+UNSW-00027,2026-07-01 09:01:48,LINUX-16,local0,Low,chrome.exe,57007,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00028,2026-07-01 09:01:56,LINUX-10,auth,Critical,vssadmin.exe,33776,ubuntu,delete shadows /all /quiet,ProcessCreate,Ransomware,1
+UNSW-00029,2026-07-01 09:01:59,LINUX-06,auth,High,powershell.exe,14378,ubuntu,repeated authentication attempts,FailedLogon,BruteForce,1
+UNSW-00030,2026-07-01 09:02:03,LINUX-10,auth,Critical,unknown.exe,48888,root,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00031,2026-07-01 09:02:07,LINUX-19,auth,Low,chrome.exe,30841,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00032,2026-07-01 09:02:12,LINUX-20,daemon,Low,chrome.exe,33189,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00033,2026-07-01 09:02:14,LINUX-14,daemon,Critical,unknown.exe,33801,ubuntu,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00034,2026-07-01 09:02:21,LINUX-20,user,Low,chrome.exe,45126,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00035,2026-07-01 09:02:25,LINUX-04,daemon,Low,chrome.exe,4340,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00036,2026-07-01 09:02:29,LINUX-17,user,Low,chrome.exe,9758,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00037,2026-07-01 09:02:31,LINUX-03,local0,Low,chrome.exe,52052,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00038,2026-07-01 09:02:35,LINUX-02,daemon,Low,chrome.exe,36581,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00039,2026-07-01 09:02:38,LINUX-02,auth,Low,chrome.exe,38796,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00040,2026-07-01 09:02:41,LINUX-03,user,Critical,unknown.exe,7601,www-data,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00041,2026-07-01 09:02:44,LINUX-04,daemon,Low,chrome.exe,22117,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00042,2026-07-01 09:02:50,LINUX-11,user,Low,chrome.exe,4508,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00043,2026-07-01 09:02:57,LINUX-06,local0,Low,chrome.exe,14056,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00044,2026-07-01 09:03:02,LINUX-10,daemon,High,w3wp.exe,16906,ubuntu,suspicious web request,WebRequest,WebAttack,1
+UNSW-00045,2026-07-01 09:03:09,LINUX-16,auth,Low,chrome.exe,3725,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00046,2026-07-01 09:03:15,LINUX-11,user,High,nmap.exe,54647,analyst,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00047,2026-07-01 09:03:19,LINUX-09,daemon,High,w3wp.exe,23889,analyst,suspicious web request,WebRequest,WebAttack,1
+UNSW-00048,2026-07-01 09:03:25,LINUX-15,local0,Critical,unknown.exe,615,analyst,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00049,2026-07-01 09:03:30,LINUX-09,auth,Low,chrome.exe,23159,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00050,2026-07-01 09:03:36,LINUX-11,local0,Low,chrome.exe,31450,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00051,2026-07-01 09:03:41,LINUX-02,local0,Low,chrome.exe,40601,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00052,2026-07-01 09:03:46,LINUX-05,local0,Low,chrome.exe,56220,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00053,2026-07-01 09:03:50,LINUX-16,daemon,Critical,vssadmin.exe,57210,www-data,delete shadows /all /quiet,ProcessCreate,Ransomware,1
+UNSW-00054,2026-07-01 09:03:57,LINUX-12,daemon,High,powershell.exe,63542,root,repeated authentication attempts,FailedLogon,BruteForce,1
+UNSW-00055,2026-07-01 09:04:00,LINUX-09,user,Low,chrome.exe,33980,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00056,2026-07-01 09:04:07,LINUX-18,local0,High,update_service.exe,30099,analyst,periodic outbound beacon,NetworkConnect,Bot,1
+UNSW-00057,2026-07-01 09:04:09,LINUX-14,auth,Critical,unknown.exe,16232,analyst,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00058,2026-07-01 09:04:11,LINUX-11,auth,High,update_service.exe,43102,analyst,periodic outbound beacon,NetworkConnect,Bot,1
+UNSW-00059,2026-07-01 09:04:17,LINUX-06,local0,High,w3wp.exe,51184,analyst,suspicious web request,WebRequest,WebAttack,1
+UNSW-00060,2026-07-01 09:04:22,LINUX-03,local0,High,nmap.exe,53249,www-data,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00061,2026-07-01 09:04:25,LINUX-10,daemon,Low,chrome.exe,34381,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00062,2026-07-01 09:04:30,LINUX-06,daemon,Low,chrome.exe,55340,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00063,2026-07-01 09:04:31,LINUX-01,local0,Low,chrome.exe,7746,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00064,2026-07-01 09:04:34,LINUX-16,daemon,High,nmap.exe,42681,ubuntu,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00065,2026-07-01 09:04:41,LINUX-08,daemon,Critical,unknown.exe,19422,analyst,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00066,2026-07-01 09:04:42,LINUX-19,user,Low,chrome.exe,36358,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00067,2026-07-01 09:04:47,LINUX-05,user,High,update_service.exe,47482,analyst,periodic outbound beacon,NetworkConnect,Bot,1
+UNSW-00068,2026-07-01 09:04:54,LINUX-07,auth,Critical,unknown.exe,1288,www-data,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00069,2026-07-01 09:04:59,LINUX-20,auth,Low,chrome.exe,46394,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00070,2026-07-01 09:05:07,LINUX-12,user,Critical,unknown.exe,53784,ubuntu,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00071,2026-07-01 09:05:09,LINUX-14,local0,Critical,unknown.exe,60263,analyst,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00072,2026-07-01 09:05:17,LINUX-17,user,High,w3wp.exe,27579,analyst,suspicious web request,WebRequest,WebAttack,1
+UNSW-00073,2026-07-01 09:05:22,LINUX-11,local0,High,powershell.exe,47620,ubuntu,repeated authentication attempts,FailedLogon,BruteForce,1
+UNSW-00074,2026-07-01 09:05:27,LINUX-17,user,Low,chrome.exe,8214,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00075,2026-07-01 09:05:29,LINUX-17,daemon,Low,chrome.exe,54025,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00076,2026-07-01 09:05:37,LINUX-16,local0,Low,chrome.exe,28941,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00077,2026-07-01 09:05:44,LINUX-04,user,Critical,unknown.exe,37571,www-data,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00078,2026-07-01 09:05:45,LINUX-16,auth,Low,chrome.exe,8116,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00079,2026-07-01 09:05:47,LINUX-03,local0,High,update_service.exe,25477,ubuntu,periodic outbound beacon,NetworkConnect,Bot,1
+UNSW-00080,2026-07-01 09:05:54,LINUX-19,daemon,Low,chrome.exe,49288,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00081,2026-07-01 09:05:55,LINUX-14,auth,Low,chrome.exe,56437,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00082,2026-07-01 09:06:02,LINUX-04,user,Low,chrome.exe,9436,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00083,2026-07-01 09:06:08,LINUX-01,local0,Low,chrome.exe,41619,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00084,2026-07-01 09:06:09,LINUX-18,local0,Low,chrome.exe,2838,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00085,2026-07-01 09:06:17,LINUX-09,local0,Critical,vssadmin.exe,13918,www-data,delete shadows /all /quiet,ProcessCreate,Ransomware,1
+UNSW-00086,2026-07-01 09:06:23,LINUX-01,daemon,High,nmap.exe,27177,analyst,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00087,2026-07-01 09:06:30,LINUX-08,auth,Low,chrome.exe,49803,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00088,2026-07-01 09:06:36,LINUX-19,local0,Low,chrome.exe,11272,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00089,2026-07-01 09:06:39,LINUX-14,user,Low,chrome.exe,8076,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00090,2026-07-01 09:06:47,LINUX-07,daemon,Low,chrome.exe,21676,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00091,2026-07-01 09:06:49,LINUX-04,local0,High,nmap.exe,38041,root,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00092,2026-07-01 09:06:51,LINUX-20,local0,Critical,vssadmin.exe,15377,root,delete shadows /all /quiet,ProcessCreate,Ransomware,1
+UNSW-00093,2026-07-01 09:06:59,LINUX-09,user,Low,chrome.exe,27691,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00094,2026-07-01 09:07:07,LINUX-02,daemon,Low,chrome.exe,33333,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00095,2026-07-01 09:07:14,LINUX-01,daemon,Low,chrome.exe,45530,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00096,2026-07-01 09:07:22,LINUX-12,auth,High,nmap.exe,64017,root,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00097,2026-07-01 09:07:26,LINUX-11,daemon,Low,chrome.exe,20093,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00098,2026-07-01 09:07:30,LINUX-07,user,Low,chrome.exe,51846,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00099,2026-07-01 09:07:36,LINUX-17,local0,Low,chrome.exe,47000,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00100,2026-07-01 09:07:44,LINUX-05,auth,Low,chrome.exe,19436,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00101,2026-07-01 09:07:50,LINUX-10,auth,Low,chrome.exe,51602,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00102,2026-07-01 09:07:54,LINUX-10,user,Low,chrome.exe,53990,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00103,2026-07-01 09:08:01,LINUX-07,local0,High,w3wp.exe,29589,root,suspicious web request,WebRequest,WebAttack,1
+UNSW-00104,2026-07-01 09:08:07,LINUX-05,user,Low,chrome.exe,37336,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00105,2026-07-01 09:08:14,LINUX-06,daemon,Low,chrome.exe,4654,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00106,2026-07-01 09:08:19,LINUX-05,daemon,Low,chrome.exe,20400,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00107,2026-07-01 09:08:27,LINUX-19,auth,Low,chrome.exe,48419,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00108,2026-07-01 09:08:32,LINUX-08,daemon,High,nmap.exe,18042,www-data,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00109,2026-07-01 09:08:34,LINUX-13,daemon,High,powershell.exe,26096,root,repeated authentication attempts,FailedLogon,BruteForce,1
+UNSW-00110,2026-07-01 09:08:35,LINUX-20,auth,Low,chrome.exe,11715,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00111,2026-07-01 09:08:37,LINUX-13,user,Low,chrome.exe,29197,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00112,2026-07-01 09:08:38,LINUX-14,auth,Low,chrome.exe,53552,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00113,2026-07-01 09:08:44,LINUX-08,auth,Low,chrome.exe,43220,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00114,2026-07-01 09:08:50,LINUX-11,local0,Low,chrome.exe,4524,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00115,2026-07-01 09:08:51,LINUX-12,local0,High,nmap.exe,19538,ubuntu,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00116,2026-07-01 09:08:54,LINUX-07,auth,Low,chrome.exe,59517,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00117,2026-07-01 09:08:58,LINUX-17,auth,High,nmap.exe,28034,analyst,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00118,2026-07-01 09:09:03,LINUX-16,local0,Low,chrome.exe,27801,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00119,2026-07-01 09:09:06,LINUX-11,daemon,Critical,unknown.exe,46949,analyst,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00120,2026-07-01 09:09:10,LINUX-06,daemon,Low,chrome.exe,50100,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00121,2026-07-01 09:09:15,LINUX-09,local0,Critical,unknown.exe,61983,ubuntu,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00122,2026-07-01 09:09:20,LINUX-17,local0,Low,chrome.exe,38509,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00123,2026-07-01 09:09:27,LINUX-10,local0,High,powershell.exe,11282,ubuntu,repeated authentication attempts,FailedLogon,BruteForce,1
+UNSW-00124,2026-07-01 09:09:33,LINUX-06,auth,Low,chrome.exe,19310,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00125,2026-07-01 09:09:40,LINUX-09,local0,Low,chrome.exe,31113,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00126,2026-07-01 09:09:47,LINUX-20,auth,Low,chrome.exe,57051,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00127,2026-07-01 09:09:51,LINUX-20,auth,Low,chrome.exe,22928,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00128,2026-07-01 09:09:59,LINUX-04,local0,Critical,vssadmin.exe,43526,ubuntu,delete shadows /all /quiet,ProcessCreate,Ransomware,1
+UNSW-00129,2026-07-01 09:10:03,LINUX-18,local0,Low,chrome.exe,6027,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00130,2026-07-01 09:10:07,LINUX-19,user,High,w3wp.exe,8450,www-data,suspicious web request,WebRequest,WebAttack,1
+UNSW-00131,2026-07-01 09:10:14,LINUX-05,user,Low,chrome.exe,54967,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00132,2026-07-01 09:10:22,LINUX-07,daemon,High,nmap.exe,46001,root,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00133,2026-07-01 09:10:25,LINUX-18,local0,Critical,unknown.exe,6477,ubuntu,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00134,2026-07-01 09:10:31,LINUX-05,local0,High,powershell.exe,62385,analyst,repeated authentication attempts,FailedLogon,BruteForce,1
+UNSW-00135,2026-07-01 09:10:34,LINUX-03,local0,High,w3wp.exe,56781,analyst,suspicious web request,WebRequest,WebAttack,1
+UNSW-00136,2026-07-01 09:10:39,LINUX-10,daemon,High,nmap.exe,6616,www-data,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00137,2026-07-01 09:10:41,LINUX-15,user,High,powershell.exe,8163,root,repeated authentication attempts,FailedLogon,BruteForce,1
+UNSW-00138,2026-07-01 09:10:44,LINUX-02,user,Low,chrome.exe,43298,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00139,2026-07-01 09:10:47,LINUX-05,local0,Low,chrome.exe,4973,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00140,2026-07-01 09:10:52,LINUX-14,daemon,Low,chrome.exe,20832,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00141,2026-07-01 09:10:59,LINUX-13,daemon,Low,chrome.exe,24914,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00142,2026-07-01 09:11:01,LINUX-18,local0,Low,chrome.exe,31351,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00143,2026-07-01 09:11:06,LINUX-09,local0,Low,chrome.exe,34217,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00144,2026-07-01 09:11:11,LINUX-05,local0,High,nmap.exe,32724,root,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00145,2026-07-01 09:11:18,LINUX-02,local0,Low,chrome.exe,32573,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00146,2026-07-01 09:11:21,LINUX-20,local0,Low,chrome.exe,3868,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00147,2026-07-01 09:11:22,LINUX-01,daemon,High,nmap.exe,50526,www-data,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00148,2026-07-01 09:11:26,LINUX-10,auth,Low,chrome.exe,8860,analyst,normal system activity,NetworkConnect,Normal,0
+UNSW-00149,2026-07-01 09:11:33,LINUX-04,auth,High,powershell.exe,52051,root,repeated authentication attempts,FailedLogon,BruteForce,1
+UNSW-00150,2026-07-01 09:11:36,LINUX-09,auth,Low,chrome.exe,56734,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00151,2026-07-01 09:11:40,LINUX-20,daemon,High,nmap.exe,6059,root,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00152,2026-07-01 09:11:47,LINUX-02,daemon,Low,chrome.exe,2779,root,normal system activity,NetworkConnect,Normal,0
+UNSW-00153,2026-07-01 09:11:48,LINUX-12,user,High,nmap.exe,48788,www-data,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00154,2026-07-01 09:11:52,LINUX-07,daemon,High,nmap.exe,2971,ubuntu,nmap -sS -p- target,ProcessCreate,PortScan,1
+UNSW-00155,2026-07-01 09:11:56,LINUX-19,auth,Low,chrome.exe,52161,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00156,2026-07-01 09:12:03,LINUX-17,user,Low,chrome.exe,19984,ubuntu,normal system activity,NetworkConnect,Normal,0
+UNSW-00157,2026-07-01 09:12:08,LINUX-01,user,High,powershell.exe,41563,www-data,repeated authentication attempts,FailedLogon,BruteForce,1
+UNSW-00158,2026-07-01 09:12:14,LINUX-04,local0,Low,chrome.exe,62074,www-data,normal system activity,NetworkConnect,Normal,0
+UNSW-00159,2026-07-01 09:12:18,LINUX-06,user,Critical,unknown.exe,1479,www-data,high-rate connection burst,NetworkConnect,DoS,1
+UNSW-00160,2026-07-01 09:12:21,LINUX-01,auth,High,update_service.exe,8762,ubuntu,periodic outbound beacon,NetworkConnect,Bot,1

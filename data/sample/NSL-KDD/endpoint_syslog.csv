@@ -1,0 +1,161 @@
+event_id,timestamp,hostname,facility,priority,process,user,message,src_ip,dst_ip,dst_port,event_type,class
+NSL--00001,2026-07-01 09:00:02,HOST-08,authpriv,4,chrome.exe,service,normal host event,10.5.43.52,10.2.245.195,443,NetworkConnect,normal
+NSL--00002,2026-07-01 09:00:04,HOST-23,authpriv,7,chrome.exe,root,normal host event,10.0.114.7,10.3.218.99,443,NetworkConnect,normal
+NSL--00003,2026-07-01 09:00:06,HOST-05,kern,4,chrome.exe,user1,normal host event,10.5.43.230,10.0.77.46,443,NetworkConnect,normal
+NSL--00004,2026-07-01 09:00:08,HOST-09,daemon,1,chrome.exe,user1,normal host event,10.2.75.82,10.2.199.115,443,NetworkConnect,normal
+NSL--00005,2026-07-01 09:00:11,HOST-13,authpriv,6,chrome.exe,service,normal host event,10.6.170.36,10.3.196.108,443,NetworkConnect,normal
+NSL--00006,2026-07-01 09:00:15,HOST-18,user,3,powershell.exe,root,repeated authentication attempts,162.242.68.236,10.1.30.234,3389,FailedLogon,bruteforce
+NSL--00007,2026-07-01 09:00:19,HOST-08,authpriv,0,chrome.exe,service,normal host event,10.6.190.14,10.1.37.123,443,NetworkConnect,normal
+NSL--00008,2026-07-01 09:00:26,HOST-01,user,6,chrome.exe,service,normal host event,10.6.172.114,10.0.146.29,443,NetworkConnect,normal
+NSL--00009,2026-07-01 09:00:34,HOST-13,daemon,1,chrome.exe,service,normal host event,10.2.139.250,10.1.193.251,443,NetworkConnect,normal
+NSL--00010,2026-07-01 09:00:42,HOST-18,authpriv,1,chrome.exe,root,normal host event,10.5.217.50,10.4.55.27,443,NetworkConnect,normal
+NSL--00011,2026-07-01 09:00:43,HOST-13,daemon,5,powershell.exe,user1,repeated authentication attempts,88.43.22.145,10.7.23.13,22,FailedLogon,bruteforce
+NSL--00012,2026-07-01 09:00:49,HOST-03,authpriv,3,vssadmin.exe,root,delete shadows /all /quiet,148.51.76.7,10.9.195.123,3389,ProcessCreate,ransomware
+NSL--00013,2026-07-01 09:00:52,HOST-16,authpriv,0,powershell.exe,root,repeated authentication attempts,94.184.220.11,10.6.122.54,445,FailedLogon,bruteforce
+NSL--00014,2026-07-01 09:00:57,HOST-15,kern,7,chrome.exe,user1,normal host event,10.2.151.42,10.1.143.148,443,NetworkConnect,normal
+NSL--00015,2026-07-01 09:01:05,HOST-22,authpriv,0,nmap.exe,service,nmap -sS -p- target,122.209.66.113,10.5.160.96,9205,ProcessCreate,portscan
+NSL--00016,2026-07-01 09:01:09,HOST-15,authpriv,1,powershell.exe,root,repeated authentication attempts,60.204.37.58,10.6.236.172,22,FailedLogon,bruteforce
+NSL--00017,2026-07-01 09:01:11,HOST-16,daemon,3,update_service.exe,user1,periodic outbound beacon,36.162.175.155,10.7.108.180,4444,NetworkConnect,bot
+NSL--00018,2026-07-01 09:01:12,HOST-13,authpriv,4,vssadmin.exe,service,delete shadows /all /quiet,74.27.108.223,10.0.216.70,139,ProcessCreate,ransomware
+NSL--00019,2026-07-01 09:01:20,HOST-23,user,5,update_service.exe,service,periodic outbound beacon,129.175.152.43,10.3.178.242,4444,NetworkConnect,bot
+NSL--00020,2026-07-01 09:01:27,HOST-15,daemon,7,unknown.exe,service,high-rate connection burst,190.162.7.39,10.7.75.128,80,NetworkConnect,dos
+NSL--00021,2026-07-01 09:01:29,HOST-10,authpriv,7,chrome.exe,service,normal host event,10.6.110.90,10.3.97.249,443,NetworkConnect,normal
+NSL--00022,2026-07-01 09:01:37,HOST-23,user,4,chrome.exe,service,normal host event,10.2.234.110,10.5.90.142,443,NetworkConnect,normal
+NSL--00023,2026-07-01 09:01:39,HOST-07,daemon,7,vssadmin.exe,service,delete shadows /all /quiet,125.53.254.192,10.9.51.163,3389,ProcessCreate,ransomware
+NSL--00024,2026-07-01 09:01:46,HOST-01,user,0,chrome.exe,root,normal host event,10.6.3.241,10.5.114.130,443,NetworkConnect,normal
+NSL--00025,2026-07-01 09:01:47,HOST-24,daemon,6,chrome.exe,user1,normal host event,10.6.123.143,10.6.98.158,443,NetworkConnect,normal
+NSL--00026,2026-07-01 09:01:50,HOST-21,daemon,0,chrome.exe,service,normal host event,10.9.200.216,10.4.81.243,443,NetworkConnect,normal
+NSL--00027,2026-07-01 09:01:52,HOST-21,authpriv,1,chrome.exe,root,normal host event,10.3.113.77,10.3.125.186,443,NetworkConnect,normal
+NSL--00028,2026-07-01 09:02:00,HOST-21,authpriv,3,w3wp.exe,service,suspicious web request,43.39.253.217,10.5.106.101,443,WebRequest,webattack
+NSL--00029,2026-07-01 09:02:07,HOST-06,kern,1,chrome.exe,root,normal host event,10.0.91.169,10.9.16.31,443,NetworkConnect,normal
+NSL--00030,2026-07-01 09:02:08,HOST-12,kern,7,chrome.exe,service,normal host event,10.3.15.84,10.2.112.22,443,NetworkConnect,normal
+NSL--00031,2026-07-01 09:02:16,HOST-24,kern,5,chrome.exe,service,normal host event,10.4.201.27,10.9.159.43,443,NetworkConnect,normal
+NSL--00032,2026-07-01 09:02:18,HOST-11,user,2,nmap.exe,user1,nmap -sS -p- target,62.17.129.151,10.6.150.155,28136,ProcessCreate,portscan
+NSL--00033,2026-07-01 09:02:22,HOST-10,daemon,3,chrome.exe,root,normal host event,10.0.163.177,10.0.168.55,443,NetworkConnect,normal
+NSL--00034,2026-07-01 09:02:27,HOST-04,user,2,powershell.exe,service,repeated authentication attempts,213.222.162.209,10.5.101.51,445,FailedLogon,bruteforce
+NSL--00035,2026-07-01 09:02:33,HOST-16,authpriv,6,nmap.exe,service,nmap -sS -p- target,220.2.236.73,10.2.206.10,15495,ProcessCreate,portscan
+NSL--00036,2026-07-01 09:02:38,HOST-01,daemon,1,chrome.exe,user1,normal host event,10.9.24.101,10.4.232.127,443,NetworkConnect,normal
+NSL--00037,2026-07-01 09:02:45,HOST-13,kern,2,chrome.exe,root,normal host event,10.0.132.227,10.0.56.13,443,NetworkConnect,normal
+NSL--00038,2026-07-01 09:02:53,HOST-10,authpriv,5,chrome.exe,service,normal host event,10.1.123.148,10.7.250.250,443,NetworkConnect,normal
+NSL--00039,2026-07-01 09:02:57,HOST-11,kern,7,nmap.exe,service,nmap -sS -p- target,74.6.110.120,10.6.96.125,48187,ProcessCreate,portscan
+NSL--00040,2026-07-01 09:03:00,HOST-15,authpriv,1,unknown.exe,root,high-rate connection burst,178.103.204.49,10.1.142.109,80,NetworkConnect,dos
+NSL--00041,2026-07-01 09:03:01,HOST-09,kern,1,update_service.exe,root,periodic outbound beacon,87.60.43.91,10.6.108.39,8080,NetworkConnect,bot
+NSL--00042,2026-07-01 09:03:08,HOST-02,kern,3,powershell.exe,root,repeated authentication attempts,172.141.252.133,10.6.55.175,22,FailedLogon,bruteforce
+NSL--00043,2026-07-01 09:03:10,HOST-01,authpriv,2,chrome.exe,service,normal host event,10.3.137.127,10.3.87.202,443,NetworkConnect,normal
+NSL--00044,2026-07-01 09:03:18,HOST-09,authpriv,2,powershell.exe,service,repeated authentication attempts,37.85.95.86,10.7.72.247,445,FailedLogon,bruteforce
+NSL--00045,2026-07-01 09:03:19,HOST-24,kern,7,nmap.exe,user1,nmap -sS -p- target,48.23.8.146,10.4.116.135,63540,ProcessCreate,portscan
+NSL--00046,2026-07-01 09:03:25,HOST-22,daemon,5,vssadmin.exe,user1,delete shadows /all /quiet,23.180.154.182,10.5.247.29,139,ProcessCreate,ransomware
+NSL--00047,2026-07-01 09:03:26,HOST-22,kern,5,chrome.exe,user1,normal host event,10.1.99.236,10.6.55.248,443,NetworkConnect,normal
+NSL--00048,2026-07-01 09:03:33,HOST-10,daemon,4,w3wp.exe,user1,suspicious web request,51.221.232.146,10.5.147.29,443,WebRequest,webattack
+NSL--00049,2026-07-01 09:03:38,HOST-10,daemon,1,chrome.exe,service,normal host event,10.9.63.14,10.7.156.2,443,NetworkConnect,normal
+NSL--00050,2026-07-01 09:03:43,HOST-20,kern,2,chrome.exe,service,normal host event,10.3.16.122,10.5.127.208,443,NetworkConnect,normal
+NSL--00051,2026-07-01 09:03:50,HOST-14,authpriv,2,nmap.exe,service,nmap -sS -p- target,54.213.102.78,10.4.43.77,21135,ProcessCreate,portscan
+NSL--00052,2026-07-01 09:03:58,HOST-19,kern,2,powershell.exe,service,repeated authentication attempts,139.215.210.119,10.0.13.246,445,FailedLogon,bruteforce
+NSL--00053,2026-07-01 09:04:03,HOST-10,user,5,chrome.exe,root,normal host event,10.8.235.215,10.0.43.15,443,NetworkConnect,normal
+NSL--00054,2026-07-01 09:04:05,HOST-04,authpriv,0,powershell.exe,root,repeated authentication attempts,56.253.69.58,10.2.154.161,445,FailedLogon,bruteforce
+NSL--00055,2026-07-01 09:04:07,HOST-22,user,1,chrome.exe,user1,normal host event,10.7.200.15,10.1.153.104,443,NetworkConnect,normal
+NSL--00056,2026-07-01 09:04:10,HOST-14,daemon,0,nmap.exe,user1,nmap -sS -p- target,142.148.148.171,10.1.252.95,12112,ProcessCreate,portscan
+NSL--00057,2026-07-01 09:04:18,HOST-17,authpriv,2,chrome.exe,service,normal host event,10.5.71.120,10.7.141.3,443,NetworkConnect,normal
+NSL--00058,2026-07-01 09:04:21,HOST-25,kern,2,chrome.exe,service,normal host event,10.4.201.18,10.7.192.247,443,NetworkConnect,normal
+NSL--00059,2026-07-01 09:04:27,HOST-06,user,6,nmap.exe,root,nmap -sS -p- target,207.81.118.25,10.1.255.240,38059,ProcessCreate,portscan
+NSL--00060,2026-07-01 09:04:28,HOST-22,kern,3,nmap.exe,root,nmap -sS -p- target,181.15.89.83,10.1.230.97,7503,ProcessCreate,portscan
+NSL--00061,2026-07-01 09:04:31,HOST-24,user,3,chrome.exe,root,normal host event,10.1.104.9,10.2.2.93,443,NetworkConnect,normal
+NSL--00062,2026-07-01 09:04:39,HOST-20,kern,0,chrome.exe,root,normal host event,10.6.36.146,10.1.65.201,443,NetworkConnect,normal
+NSL--00063,2026-07-01 09:04:44,HOST-11,user,4,w3wp.exe,root,suspicious web request,39.123.159.103,10.9.29.140,80,WebRequest,webattack
+NSL--00064,2026-07-01 09:04:50,HOST-09,authpriv,1,update_service.exe,root,periodic outbound beacon,35.120.252.19,10.9.18.89,9001,NetworkConnect,bot
+NSL--00065,2026-07-01 09:04:58,HOST-23,daemon,6,chrome.exe,service,normal host event,10.0.28.7,10.3.194.175,443,NetworkConnect,normal
+NSL--00066,2026-07-01 09:05:05,HOST-18,authpriv,0,chrome.exe,service,normal host event,10.3.175.112,10.0.121.60,443,NetworkConnect,normal
+NSL--00067,2026-07-01 09:05:09,HOST-03,kern,3,unknown.exe,user1,high-rate connection burst,31.160.179.155,10.3.149.34,80,NetworkConnect,dos
+NSL--00068,2026-07-01 09:05:15,HOST-23,user,4,update_service.exe,root,periodic outbound beacon,219.149.125.135,10.4.163.179,9001,NetworkConnect,bot
+NSL--00069,2026-07-01 09:05:19,HOST-19,user,4,update_service.exe,root,periodic outbound beacon,115.72.18.251,10.3.225.167,8080,NetworkConnect,bot
+NSL--00070,2026-07-01 09:05:20,HOST-25,kern,0,chrome.exe,service,normal host event,10.7.22.58,10.3.194.48,443,NetworkConnect,normal
+NSL--00071,2026-07-01 09:05:26,HOST-24,kern,2,w3wp.exe,user1,suspicious web request,179.222.218.201,10.0.55.142,443,WebRequest,webattack
+NSL--00072,2026-07-01 09:05:34,HOST-22,kern,0,powershell.exe,root,repeated authentication attempts,90.43.127.198,10.8.151.87,22,FailedLogon,bruteforce
+NSL--00073,2026-07-01 09:05:39,HOST-09,kern,1,chrome.exe,user1,normal host event,10.7.4.120,10.0.183.123,443,NetworkConnect,normal
+NSL--00074,2026-07-01 09:05:42,HOST-15,kern,0,chrome.exe,service,normal host event,10.2.75.224,10.9.25.60,443,NetworkConnect,normal
+NSL--00075,2026-07-01 09:05:46,HOST-12,user,1,chrome.exe,service,normal host event,10.0.120.90,10.1.39.130,443,NetworkConnect,normal
+NSL--00076,2026-07-01 09:05:53,HOST-20,daemon,5,update_service.exe,service,periodic outbound beacon,124.191.240.242,10.4.15.42,9001,NetworkConnect,bot
+NSL--00077,2026-07-01 09:05:59,HOST-17,user,5,w3wp.exe,user1,suspicious web request,215.40.39.246,10.3.214.138,80,WebRequest,webattack
+NSL--00078,2026-07-01 09:06:03,HOST-12,user,3,unknown.exe,user1,high-rate connection burst,136.161.59.178,10.3.227.188,443,NetworkConnect,dos
+NSL--00079,2026-07-01 09:06:10,HOST-25,daemon,2,chrome.exe,user1,normal host event,10.4.146.88,10.5.60.21,443,NetworkConnect,normal
+NSL--00080,2026-07-01 09:06:11,HOST-23,daemon,4,chrome.exe,root,normal host event,10.0.220.7,10.2.37.34,443,NetworkConnect,normal
+NSL--00081,2026-07-01 09:06:17,HOST-24,authpriv,2,update_service.exe,root,periodic outbound beacon,209.181.229.234,10.6.230.190,9001,NetworkConnect,bot
+NSL--00082,2026-07-01 09:06:23,HOST-25,daemon,2,nmap.exe,root,nmap -sS -p- target,204.143.49.60,10.4.252.88,29723,ProcessCreate,portscan
+NSL--00083,2026-07-01 09:06:27,HOST-08,kern,2,chrome.exe,root,normal host event,10.2.60.74,10.4.249.113,443,NetworkConnect,normal
+NSL--00084,2026-07-01 09:06:31,HOST-15,kern,1,chrome.exe,service,normal host event,10.8.99.2,10.7.13.95,443,NetworkConnect,normal
+NSL--00085,2026-07-01 09:06:33,HOST-21,authpriv,5,chrome.exe,root,normal host event,10.1.181.206,10.1.113.187,443,NetworkConnect,normal
+NSL--00086,2026-07-01 09:06:40,HOST-06,user,4,chrome.exe,root,normal host event,10.0.125.36,10.9.192.224,443,NetworkConnect,normal
+NSL--00087,2026-07-01 09:06:44,HOST-22,daemon,4,nmap.exe,root,nmap -sS -p- target,145.106.91.10,10.6.134.158,5814,ProcessCreate,portscan
+NSL--00088,2026-07-01 09:06:49,HOST-15,kern,1,nmap.exe,user1,nmap -sS -p- target,143.151.49.57,10.1.147.108,32128,ProcessCreate,portscan
+NSL--00089,2026-07-01 09:06:56,HOST-13,user,6,powershell.exe,user1,repeated authentication attempts,80.14.148.69,10.8.110.228,3389,FailedLogon,bruteforce
+NSL--00090,2026-07-01 09:07:01,HOST-24,authpriv,6,update_service.exe,root,periodic outbound beacon,134.209.113.147,10.2.105.200,8080,NetworkConnect,bot
+NSL--00091,2026-07-01 09:07:07,HOST-18,daemon,0,update_service.exe,root,periodic outbound beacon,73.185.101.253,10.2.202.221,9001,NetworkConnect,bot
+NSL--00092,2026-07-01 09:07:08,HOST-03,authpriv,6,powershell.exe,root,repeated authentication attempts,92.154.12.59,10.3.17.70,22,FailedLogon,bruteforce
+NSL--00093,2026-07-01 09:07:09,HOST-19,user,6,powershell.exe,user1,repeated authentication attempts,175.159.165.109,10.8.11.78,445,FailedLogon,bruteforce
+NSL--00094,2026-07-01 09:07:16,HOST-01,user,3,chrome.exe,user1,normal host event,10.8.125.98,10.0.254.187,443,NetworkConnect,normal
+NSL--00095,2026-07-01 09:07:22,HOST-16,daemon,0,chrome.exe,user1,normal host event,10.1.48.144,10.2.106.222,443,NetworkConnect,normal
+NSL--00096,2026-07-01 09:07:27,HOST-21,daemon,5,chrome.exe,user1,normal host event,10.9.208.224,10.0.137.177,443,NetworkConnect,normal
+NSL--00097,2026-07-01 09:07:35,HOST-14,user,2,chrome.exe,service,normal host event,10.1.192.33,10.0.82.134,443,NetworkConnect,normal
+NSL--00098,2026-07-01 09:07:43,HOST-07,kern,4,chrome.exe,user1,normal host event,10.1.222.76,10.4.165.158,443,NetworkConnect,normal
+NSL--00099,2026-07-01 09:07:51,HOST-15,kern,1,chrome.exe,root,normal host event,10.5.213.46,10.2.240.18,443,NetworkConnect,normal
+NSL--00100,2026-07-01 09:07:59,HOST-24,daemon,4,nmap.exe,root,nmap -sS -p- target,90.145.218.150,10.4.188.160,4376,ProcessCreate,portscan
+NSL--00101,2026-07-01 09:08:04,HOST-16,authpriv,5,chrome.exe,root,normal host event,10.9.242.54,10.2.1.201,443,NetworkConnect,normal
+NSL--00102,2026-07-01 09:08:05,HOST-11,authpriv,3,chrome.exe,root,normal host event,10.4.60.62,10.8.201.97,443,NetworkConnect,normal
+NSL--00103,2026-07-01 09:08:10,HOST-07,user,5,powershell.exe,root,repeated authentication attempts,50.222.178.46,10.0.187.219,3389,FailedLogon,bruteforce
+NSL--00104,2026-07-01 09:08:11,HOST-23,kern,4,chrome.exe,service,normal host event,10.1.188.235,10.4.6.156,443,NetworkConnect,normal
+NSL--00105,2026-07-01 09:08:12,HOST-04,authpriv,7,vssadmin.exe,service,delete shadows /all /quiet,64.242.53.10,10.5.14.157,139,ProcessCreate,ransomware
+NSL--00106,2026-07-01 09:08:13,HOST-03,daemon,2,chrome.exe,service,normal host event,10.5.86.232,10.9.187.133,443,NetworkConnect,normal
+NSL--00107,2026-07-01 09:08:18,HOST-23,authpriv,7,chrome.exe,root,normal host event,10.8.209.45,10.0.159.71,443,NetworkConnect,normal
+NSL--00108,2026-07-01 09:08:20,HOST-21,daemon,2,update_service.exe,user1,periodic outbound beacon,180.10.86.202,10.0.111.164,4444,NetworkConnect,bot
+NSL--00109,2026-07-01 09:08:21,HOST-19,kern,5,chrome.exe,service,normal host event,10.3.96.70,10.3.90.251,443,NetworkConnect,normal
+NSL--00110,2026-07-01 09:08:29,HOST-09,daemon,7,unknown.exe,user1,high-rate connection burst,157.107.222.89,10.4.106.88,80,NetworkConnect,dos
+NSL--00111,2026-07-01 09:08:30,HOST-11,kern,1,w3wp.exe,root,suspicious web request,170.165.190.145,10.6.17.83,80,WebRequest,webattack
+NSL--00112,2026-07-01 09:08:36,HOST-13,kern,0,chrome.exe,root,normal host event,10.7.222.188,10.6.242.214,443,NetworkConnect,normal
+NSL--00113,2026-07-01 09:08:38,HOST-02,authpriv,4,chrome.exe,root,normal host event,10.8.85.237,10.4.101.244,443,NetworkConnect,normal
+NSL--00114,2026-07-01 09:08:44,HOST-25,kern,0,chrome.exe,user1,normal host event,10.2.154.79,10.1.94.61,443,NetworkConnect,normal
+NSL--00115,2026-07-01 09:08:47,HOST-22,user,6,chrome.exe,service,normal host event,10.6.237.181,10.3.49.100,443,NetworkConnect,normal
+NSL--00116,2026-07-01 09:08:49,HOST-07,authpriv,3,chrome.exe,user1,normal host event,10.5.185.88,10.8.0.157,443,NetworkConnect,normal
+NSL--00117,2026-07-01 09:08:56,HOST-04,user,1,chrome.exe,user1,normal host event,10.4.198.173,10.7.17.67,443,NetworkConnect,normal
+NSL--00118,2026-07-01 09:08:58,HOST-15,kern,7,nmap.exe,service,nmap -sS -p- target,149.196.232.3,10.7.205.109,26508,ProcessCreate,portscan
+NSL--00119,2026-07-01 09:09:04,HOST-15,user,0,unknown.exe,user1,high-rate connection burst,214.196.40.39,10.0.172.243,80,NetworkConnect,dos
+NSL--00120,2026-07-01 09:09:09,HOST-01,user,5,chrome.exe,user1,normal host event,10.5.129.109,10.5.151.197,443,NetworkConnect,normal
+NSL--00121,2026-07-01 09:09:10,HOST-24,user,0,nmap.exe,root,nmap -sS -p- target,64.43.48.33,10.2.252.111,23413,ProcessCreate,portscan
+NSL--00122,2026-07-01 09:09:16,HOST-19,kern,4,chrome.exe,service,normal host event,10.4.216.103,10.0.94.244,443,NetworkConnect,normal
+NSL--00123,2026-07-01 09:09:20,HOST-01,user,2,powershell.exe,user1,repeated authentication attempts,211.95.141.129,10.0.204.233,3389,FailedLogon,bruteforce
+NSL--00124,2026-07-01 09:09:25,HOST-13,user,0,chrome.exe,user1,normal host event,10.0.166.57,10.1.147.187,443,NetworkConnect,normal
+NSL--00125,2026-07-01 09:09:31,HOST-12,authpriv,3,chrome.exe,service,normal host event,10.8.87.173,10.6.130.104,443,NetworkConnect,normal
+NSL--00126,2026-07-01 09:09:37,HOST-05,user,1,chrome.exe,root,normal host event,10.2.85.160,10.5.220.107,443,NetworkConnect,normal
+NSL--00127,2026-07-01 09:09:44,HOST-22,kern,6,chrome.exe,root,normal host event,10.6.209.91,10.3.214.231,443,NetworkConnect,normal
+NSL--00128,2026-07-01 09:09:51,HOST-14,user,3,chrome.exe,service,normal host event,10.4.1.137,10.5.237.168,443,NetworkConnect,normal
+NSL--00129,2026-07-01 09:09:52,HOST-06,user,5,nmap.exe,service,nmap -sS -p- target,103.127.85.146,10.7.46.244,9082,ProcessCreate,portscan
+NSL--00130,2026-07-01 09:09:56,HOST-17,authpriv,5,chrome.exe,root,normal host event,10.1.15.53,10.9.236.118,443,NetworkConnect,normal
+NSL--00131,2026-07-01 09:10:00,HOST-23,authpriv,7,chrome.exe,user1,normal host event,10.6.240.221,10.6.36.201,443,NetworkConnect,normal
+NSL--00132,2026-07-01 09:10:01,HOST-11,daemon,3,chrome.exe,user1,normal host event,10.8.225.110,10.1.53.38,443,NetworkConnect,normal
+NSL--00133,2026-07-01 09:10:05,HOST-25,daemon,2,chrome.exe,service,normal host event,10.4.175.76,10.7.169.202,443,NetworkConnect,normal
+NSL--00134,2026-07-01 09:10:10,HOST-01,daemon,4,chrome.exe,root,normal host event,10.2.156.122,10.7.150.40,443,NetworkConnect,normal
+NSL--00135,2026-07-01 09:10:11,HOST-13,authpriv,1,chrome.exe,user1,normal host event,10.2.160.134,10.5.193.222,443,NetworkConnect,normal
+NSL--00136,2026-07-01 09:10:15,HOST-21,authpriv,5,chrome.exe,service,normal host event,10.3.182.128,10.7.6.216,443,NetworkConnect,normal
+NSL--00137,2026-07-01 09:10:17,HOST-09,kern,1,chrome.exe,service,normal host event,10.8.126.63,10.4.93.177,443,NetworkConnect,normal
+NSL--00138,2026-07-01 09:10:21,HOST-16,authpriv,7,powershell.exe,root,repeated authentication attempts,73.116.124.150,10.9.244.119,22,FailedLogon,bruteforce
+NSL--00139,2026-07-01 09:10:29,HOST-15,authpriv,4,chrome.exe,user1,normal host event,10.9.4.149,10.6.57.185,443,NetworkConnect,normal
+NSL--00140,2026-07-01 09:10:34,HOST-25,daemon,7,chrome.exe,root,normal host event,10.4.135.223,10.8.127.88,443,NetworkConnect,normal
+NSL--00141,2026-07-01 09:10:40,HOST-17,kern,5,update_service.exe,service,periodic outbound beacon,214.221.155.25,10.7.175.164,4444,NetworkConnect,bot
+NSL--00142,2026-07-01 09:10:48,HOST-21,user,4,chrome.exe,root,normal host event,10.2.98.197,10.6.87.219,443,NetworkConnect,normal
+NSL--00143,2026-07-01 09:10:53,HOST-12,daemon,7,chrome.exe,user1,normal host event,10.5.161.116,10.4.217.145,443,NetworkConnect,normal
+NSL--00144,2026-07-01 09:10:54,HOST-06,kern,7,unknown.exe,service,high-rate connection burst,102.218.195.84,10.8.102.205,443,NetworkConnect,dos
+NSL--00145,2026-07-01 09:11:02,HOST-24,authpriv,5,w3wp.exe,service,suspicious web request,91.192.30.26,10.0.175.71,443,WebRequest,webattack
+NSL--00146,2026-07-01 09:11:09,HOST-23,kern,5,unknown.exe,user1,high-rate connection burst,42.224.125.84,10.9.133.143,443,NetworkConnect,dos
+NSL--00147,2026-07-01 09:11:13,HOST-02,kern,0,chrome.exe,service,normal host event,10.4.130.155,10.0.71.31,443,NetworkConnect,normal
+NSL--00148,2026-07-01 09:11:20,HOST-15,daemon,1,vssadmin.exe,service,delete shadows /all /quiet,167.170.34.189,10.1.47.250,139,ProcessCreate,ransomware
+NSL--00149,2026-07-01 09:11:27,HOST-08,kern,6,unknown.exe,root,high-rate connection burst,66.173.232.136,10.6.10.103,80,NetworkConnect,dos
+NSL--00150,2026-07-01 09:11:32,HOST-20,authpriv,2,unknown.exe,service,high-rate connection burst,190.102.181.229,10.9.78.49,443,NetworkConnect,dos
+NSL--00151,2026-07-01 09:11:38,HOST-13,authpriv,7,w3wp.exe,service,suspicious web request,97.83.217.254,10.4.119.240,80,WebRequest,webattack
+NSL--00152,2026-07-01 09:11:42,HOST-11,user,3,chrome.exe,root,normal host event,10.9.63.24,10.2.62.42,443,NetworkConnect,normal
+NSL--00153,2026-07-01 09:11:44,HOST-21,kern,3,unknown.exe,service,high-rate connection burst,24.3.194.206,10.6.204.247,443,NetworkConnect,dos
+NSL--00154,2026-07-01 09:11:46,HOST-02,authpriv,3,nmap.exe,service,nmap -sS -p- target,185.165.23.37,10.3.90.145,53096,ProcessCreate,portscan
+NSL--00155,2026-07-01 09:11:51,HOST-09,kern,0,chrome.exe,root,normal host event,10.2.92.94,10.1.83.8,443,NetworkConnect,normal
+NSL--00156,2026-07-01 09:11:57,HOST-15,user,7,chrome.exe,root,normal host event,10.6.86.41,10.1.7.90,443,NetworkConnect,normal
+NSL--00157,2026-07-01 09:11:58,HOST-24,authpriv,6,chrome.exe,user1,normal host event,10.1.244.127,10.9.100.33,443,NetworkConnect,normal
+NSL--00158,2026-07-01 09:12:00,HOST-13,authpriv,3,chrome.exe,root,normal host event,10.9.136.195,10.2.167.109,443,NetworkConnect,normal
+NSL--00159,2026-07-01 09:12:01,HOST-18,user,1,chrome.exe,service,normal host event,10.9.246.124,10.5.96.161,443,NetworkConnect,normal
+NSL--00160,2026-07-01 09:12:06,HOST-15,authpriv,1,nmap.exe,service,nmap -sS -p- target,144.233.49.172,10.5.134.17,33718,ProcessCreate,portscan

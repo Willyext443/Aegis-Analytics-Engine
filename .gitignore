@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.idea/
+.vscode/
+.pytest_cache/
+.env
+models/trained/**/*.joblib
+data/outputs/*.csv
+data/outputs/*.json
+data/outputs/predictions/*
+!data/outputs/.gitkeep
+!data/outputs/predictions/.gitkeep
